@@ -1,0 +1,4 @@
+# Never commit memory copies or program files:
+# a backup of the light contains your Wi-Fi name and password.
+*.bin
+tool-env/
